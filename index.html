@@ -1,0 +1,73 @@
+
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Website Builder Challenge</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Roboto', sans-serif;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(to right, #0078D7, #00B294);
+      color: white;
+      text-align: center;
+    }
+
+    img {
+      max-width: 250px;
+      margin: 20px 0;
+      border-radius: 8px;
+      transition: transform 0.3s ease;
+    }
+
+    img:hover {
+      transform: scale(1.05);
+    }
+
+    footer {
+      margin-top: auto;
+      padding: 15px;
+    }
+
+    footer a {
+      color: white;
+      text-decoration: none;
+      visibility: hidden;
+    }
+
+    footer:hover a {
+      visibility: visible;
+    }
+  </style>
+</head>
+<body>
+  <h1>Loading...</h1>
+
+  <!-- Image of Microsoft Product -->
+  <a href="https://www.microsoft.com/windows" target="_blank">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/8/87/Windows_logo_-_2021.svg" alt="Microsoft Windows Logo">
+  </a>
+
+  <footer>
+    <a href="https://www.microsoft.com" target="_blank">Go to Microsoft</a>
+  </footer>
+
+  <script>
+    // Change h1 text on load
+    window.onload = function() {
+      document.querySelector("h1").innerText = "Welcome, Team Name!";
+      console.log("Congrats, you’re closer to the password! 🚀");
+    }
+  </script>
+</body>
+</html>
